@@ -1,12 +1,16 @@
-
 <!DOCTYPE html>
 <html lang="fr">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0755C9">
-  <meta name="description" content="MY INDROP : découvre une sélection de vêtements, chaussures et accessoires pour affirmer ton style.">
-  <title>MY INDROP — Trouve ton style</title>
+  <title>MY INDROP — Boutique mode, chaussures, accessoires et électronique</title>
+  <meta name="description" content="MY INDROP : découvre une sélection de vêtements, chaussures, accessoires et électronique. Compare, choisis et commande via notre partenaire Lovegobuy.">
+  <meta property="og:title" content="MY INDROP — Trouve ton style">
+  <meta property="og:description" content="Une sélection mode à explorer : vêtements, chaussures, accessoires et électronique.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+  <link rel="icon" type="image/png" href="assets/logo.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Nunito:wght@700;800;900;1000&display=swap" rel="stylesheet">
@@ -49,7 +53,7 @@
         <a class="primary-button" href="#catalogue">
           DÉCOUVRIR LA SÉLECTION <span>↗</span>
         </a>
-        <div class="hero-note">624 références à explorer</div>
+        <div class="hero-note" id="heroCount">Une sélection à explorer</div>
       </div>
 
       <div class="hero-art">
@@ -80,29 +84,22 @@
       </div>
 
       <div class="universe-grid">
-        <a href="#catalogue" class="universe-card universe-blue"
-           data-category="Vêtements">
+        <a href="#catalogue" class="universe-card universe-blue" data-category="Vêtements">
           <span>01 / VÊTEMENTS</span>
           <strong>Build<br>your look.</strong>
           <small>Explorer ↗</small>
         </a>
-
-        <a href="#catalogue" class="universe-card universe-orange"
-           data-category="Chaussures">
+        <a href="#catalogue" class="universe-card universe-orange" data-category="Chaussures">
           <span>02 / CHAUSSURES</span>
           <strong>Step into<br>your style.</strong>
           <small>Explorer ↗</small>
         </a>
-
-        <a href="#catalogue" class="universe-card universe-yellow"
-           data-category="Accessoires">
+        <a href="#catalogue" class="universe-card universe-yellow" data-category="Accessoires">
           <span>03 / ACCESSOIRES</span>
           <strong>Details<br>matter.</strong>
           <small>Explorer ↗</small>
         </a>
-
-        <a href="#catalogue" class="universe-card universe-dark"
-           data-category="Électronique">
+        <a href="#catalogue" class="universe-card universe-dark" data-category="Électronique">
           <span>04 / ÉLECTRONIQUE</span>
           <strong>Everyday<br>essentials.</strong>
           <small>Explorer ↗</small>
@@ -125,8 +122,7 @@
       <div class="catalogue-tools">
         <label class="search-box">
           <span>⌕</span>
-          <input id="search" type="search"
-                 placeholder="Une pièce, une envie, une recherche…">
+          <input id="search" type="search" placeholder="Une pièce, une envie, une recherche…">
         </label>
 
         <select id="sort" aria-label="Trier les produits">
@@ -230,7 +226,7 @@
   </footer>
 
   <div class="overlay" id="overlay">
-    <aside class="drawer">
+    <aside class="drawer" aria-label="Panier">
       <div class="drawer-head">
         <h3>Ma sélection</h3>
         <button id="closeCart" aria-label="Fermer">×</button>
@@ -247,15 +243,7 @@
     </aside>
   </div>
 
-  <!--
-    IMPORTANT :
-    Reprendre ici, sans le modifier, le bloc <script> complet
-    de l'ancien index.html contenant const PRODUCTS = [...]
-    et les fonctions du catalogue.
-
-    Il contient les 624 références, leurs prix, leurs identifiants,
-    leurs albums et leurs chemins d'images.
-  -->
-
+  <script src="catalogue.js"></script>
+  <script src="script.js"></script>
 </body>
 </html>
