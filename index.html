@@ -5,9 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0755C9">
   <title>MY INDROP — Boutique mode, chaussures, accessoires et électronique</title>
-  <meta name="description" content="MY INDROP : découvre une sélection de vêtements, chaussures, accessoires et électronique. Compare, choisis et commande via notre partenaire Lovegobuy.">
+  <meta name="description" content="MY INDROP : sélection de vêtements, chaussures, accessoires et électronique. Compare, choisis et commande via notre partenaire Lovegobuy.">
   <meta property="og:title" content="MY INDROP — Trouve ton style">
-  <meta property="og:description" content="Une sélection mode à explorer : vêtements, chaussures, accessoires et électronique.">
+  <meta property="og:description" content="Vêtements, chaussures, accessoires et électronique : explore et commande via notre partenaire.">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="fr_FR">
   <link rel="icon" type="image/png" href="assets/logo.png">
@@ -15,29 +15,33 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Nunito:wght@700;800;900;1000&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "OnlineStore",
+    "name": "MY INDROP",
+    "url": "https://eni-dev09.github.io/",
+    "description": "Sélection de vêtements, chaussures, accessoires et électronique.",
+    "areaServed": "FR"
+  }
+  </script>
 </head>
 
 <body>
-  <div class="announcement">
-    TON STYLE. TES ENVIES. TON INDROP.
-  </div>
+  <div class="announcement">TON STYLE. TES ENVIES. TON INDROP.</div>
 
   <header class="header">
     <nav class="nav">
       <a class="logo" href="#accueil" aria-label="MY INDROP">
         <span>MY</span> INDROP<span class="logo-dot">®</span>
       </a>
-
       <div class="nav-links">
         <a href="#catalogue">Catalogue</a>
         <a href="#univers">Nos univers</a>
         <a href="#concept">Le concept</a>
         <a href="#faq">FAQ</a>
       </div>
-
-      <button class="cart-button" id="openCart">
-        Mon panier <span id="cartCount">0</span>
-      </button>
+      <button class="cart-button" id="openCart">Mon panier <span id="cartCount">0</span></button>
     </nav>
   </header>
 
@@ -46,16 +50,10 @@
       <div class="hero-content">
         <span class="eyebrow">WELCOME TO MY INDROP</span>
         <h1>Le style<br>qui te <span>ressemble.</span></h1>
-        <p>
-          Des pièces, des accessoires et des essentiels à découvrir.
-          Trouve tes prochaines inspirations et compose ton propre style.
-        </p>
-        <a class="primary-button" href="#catalogue">
-          DÉCOUVRIR LA SÉLECTION <span>↗</span>
-        </a>
+        <p>Des pièces, des accessoires et des essentiels à découvrir. Trouve tes prochaines inspirations et compose ton propre style.</p>
+        <a class="primary-button" href="#catalogue">DÉCOUVRIR LA SÉLECTION <span>↗</span></a>
         <div class="hero-note" id="heroCount">Une sélection à explorer</div>
       </div>
-
       <div class="hero-art">
         <div class="hero-circle"></div>
         <div class="hero-card">
@@ -82,27 +80,18 @@
         </div>
         <a href="#catalogue" class="text-link">Tout découvrir ↗</a>
       </div>
-
       <div class="universe-grid">
         <a href="#catalogue" class="universe-card universe-blue" data-category="Vêtements">
-          <span>01 / VÊTEMENTS</span>
-          <strong>Build<br>your look.</strong>
-          <small>Explorer ↗</small>
+          <span>01 / VÊTEMENTS</span><strong>Build<br>your look.</strong><small>Explorer ↗</small>
         </a>
         <a href="#catalogue" class="universe-card universe-orange" data-category="Chaussures">
-          <span>02 / CHAUSSURES</span>
-          <strong>Step into<br>your style.</strong>
-          <small>Explorer ↗</small>
+          <span>02 / CHAUSSURES</span><strong>Step into<br>your style.</strong><small>Explorer ↗</small>
         </a>
         <a href="#catalogue" class="universe-card universe-yellow" data-category="Accessoires">
-          <span>03 / ACCESSOIRES</span>
-          <strong>Details<br>matter.</strong>
-          <small>Explorer ↗</small>
+          <span>03 / ACCESSOIRES</span><strong>Details<br>matter.</strong><small>Explorer ↗</small>
         </a>
         <a href="#catalogue" class="universe-card universe-dark" data-category="Électronique">
-          <span>04 / ÉLECTRONIQUE</span>
-          <strong>Everyday<br>essentials.</strong>
-          <small>Explorer ↗</small>
+          <span>04 / ÉLECTRONIQUE</span><strong>Everyday<br>essentials.</strong><small>Explorer ↗</small>
         </a>
       </div>
     </section>
@@ -112,9 +101,7 @@
         <div>
           <span class="eyebrow">LA SÉLECTION MY INDROP</span>
           <h2>Trouve ton <span>prochain coup de cœur.</span></h2>
-          <p class="section-description">
-            Explore les références, compare les prix et découvre les photos.
-          </p>
+          <p class="section-description">Explore les références, compare les prix et découvre les photos.</p>
         </div>
         <span class="product-count" id="count"></span>
       </div>
@@ -122,21 +109,43 @@
       <div class="catalogue-tools">
         <label class="search-box">
           <span>⌕</span>
-          <input id="search" type="search" placeholder="Une pièce, une envie, une recherche…">
+          <input id="search" type="search" placeholder="Une pièce, une marque, une envie…">
         </label>
-
-        <select id="sort" aria-label="Trier les produits">
+        <select id="sort" aria-label="Trier">
           <option value="featured">Notre sélection</option>
           <option value="priceAsc">Prix croissant</option>
           <option value="priceDesc">Prix décroissant</option>
           <option value="name">Nom A à Z</option>
+          <option value="brand">Marque A à Z</option>
         </select>
-
-        <select id="perPage" aria-label="Nombre de produits">
+        <select id="perPage" aria-label="Nombre par page">
           <option value="24">24 articles</option>
           <option value="48">48 articles</option>
           <option value="96">96 articles</option>
         </select>
+        <div class="view-toggle">
+          <button id="viewGrid" class="active" aria-label="Vue grille">▦</button>
+          <button id="viewList" aria-label="Vue liste">☰</button>
+        </div>
+      </div>
+
+      <button class="filters-toggle" id="filtersToggle" aria-expanded="false">
+        <span>Filtres</span><span class="chev">▾</span>
+      </button>
+      <div class="filter-panel" id="filterPanel">
+        <div class="filter-group">
+          <label for="brandFilter">Marque</label>
+          <select id="brandFilter"><option value="">Toutes les marques</option></select>
+        </div>
+        <div class="filter-group">
+          <label for="minPrice">Prix min (€)</label>
+          <input type="number" id="minPrice" min="0" placeholder="0">
+        </div>
+        <div class="filter-group">
+          <label for="maxPrice">Prix max (€)</label>
+          <input type="number" id="maxPrice" min="0" placeholder="999">
+        </div>
+        <button type="button" class="reset-filters" id="resetFilters">Réinitialiser</button>
       </div>
 
       <div class="chips" id="chips"></div>
@@ -155,67 +164,37 @@
         <h2>Ton style.<br>Ta sélection.<br><span>Ton INDROP.</span></h2>
       </div>
       <div class="concept-text">
-        <p>
-          MY INDROP rassemble plusieurs univers pour te permettre
-          de découvrir des pièces et des inspirations au même endroit.
-        </p>
-        <p>
-          Chaque fiche présente les informations disponibles sur le produit.
-          Les prix affichés sont des estimations et ne constituent pas
-          un prix final garanti.
-        </p>
-        <a href="#catalogue" class="primary-button">
-          TROUVER MON INDROP ↗
-        </a>
+        <p>MY INDROP rassemble plusieurs univers pour te permettre de découvrir des pièces et des inspirations au même endroit.</p>
+        <p>Chaque fiche présente les informations disponibles sur le produit. Les prix affichés sont des estimations et ne constituent pas un prix final garanti.</p>
+        <a href="#catalogue" class="primary-button">TROUVER MON INDROP ↗</a>
       </div>
     </section>
 
     <section class="faq" id="faq">
       <span class="eyebrow">BESOIN D'INFORMATIONS ?</span>
       <h2>Les questions <span>essentielles.</span></h2>
-
       <details>
         <summary>Comment commander un article ?</summary>
-        <p>
-          Clique sur « Commander » sur la fiche du produit.
-          Tu seras redirigé vers notre partenaire Lovegobuy
-          pour consulter les conditions et finaliser ta commande.
-        </p>
+        <p>Clique sur « Commander » sur la fiche du produit. Tu seras redirigé vers notre partenaire Lovegobuy pour consulter les conditions et finaliser ta commande.</p>
       </details>
-
       <details>
         <summary>Les prix affichés sont-ils définitifs ?</summary>
-        <p>
-          Non. Ce sont des estimations en euros.
-          Les frais de livraison, taxes et éventuels frais de service
-          ne sont pas inclus. Vérifie le prix final chez le partenaire.
-        </p>
+        <p>Non. Ce sont des estimations en euros. Les frais de livraison, taxes et éventuels frais de service ne sont pas inclus. Vérifie le prix final chez le partenaire.</p>
       </details>
-
       <details>
         <summary>À quoi sert le panier ?</summary>
-        <p>
-          Le panier sert à conserver une sélection d'articles pendant
-          ta visite. Il ne constitue pas une commande et aucun paiement
-          n'est réalisé sur ce site.
-        </p>
+        <p>Le panier sert à conserver une sélection d'articles pendant ta visite. Il ne constitue pas une commande et aucun paiement n'est réalisé sur ce site.</p>
       </details>
-
       <details>
         <summary>Comment consulter les photos supplémentaires ?</summary>
-        <p>
-          Lorsqu'un album est disponible, utilise le bouton « Album »
-          présent sur la fiche du produit.
-        </p>
+        <p>Lorsqu'un album est disponible, utilise le bouton « Album » présent sur la fiche du produit.</p>
       </details>
     </section>
   </main>
 
   <footer class="footer">
     <div class="footer-main">
-      <a class="logo footer-logo" href="#accueil">
-        <span>MY</span> INDROP<span class="logo-dot">®</span>
-      </a>
+      <a class="logo footer-logo" href="#accueil"><span>MY</span> INDROP<span class="logo-dot">®</span></a>
       <p>Ton style commence ici.</p>
       <a href="#catalogue">Découvrir le catalogue ↗</a>
     </div>
@@ -232,16 +211,45 @@
         <button id="closeCart" aria-label="Fermer">×</button>
       </div>
       <div id="cartItems"></div>
-      <div class="cart-total">
-        <span>Total estimé</span>
-        <strong id="total">0 €</strong>
-      </div>
-      <p class="cart-note">
-        Ce panier est une liste de sélection locale. Il ne réalise
-        aucun paiement et ne transmet pas automatiquement une commande.
-      </p>
+      <div class="cart-total"><span>Total estimé</span><strong id="total">0 €</strong></div>
+      <p class="cart-note">Ce panier est une liste de sélection locale. Il ne réalise aucun paiement et ne transmet pas automatiquement une commande.</p>
     </aside>
   </div>
+
+  <div class="modal-overlay" id="modalOverlay" aria-hidden="true">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="modalClose" aria-label="Fermer">×</button>
+      <div class="modal-body">
+        <div class="modal-media">
+          <img id="modalImage" alt="">
+          <span class="modal-badge" id="modalCategory"></span>
+        </div>
+        <div class="modal-info">
+          <div class="modal-meta">
+            <span class="modal-brand" id="modalBrand"></span>
+            <span class="modal-sub" id="modalSub"></span>
+          </div>
+          <h2 id="modalTitle"></h2>
+          <p class="modal-original" id="modalOriginal"></p>
+          <div class="modal-price" id="modalPrice"></div>
+          <p class="modal-note">Prix estimé en euros. Le prix final peut varier chez le partenaire.</p>
+          <div class="modal-actions">
+            <a class="modal-btn primary" id="modalBuy" target="_blank" rel="noopener sponsored">Commander ↗</a>
+            <a class="modal-btn" id="modalAlbum" target="_blank" rel="noopener">Album</a>
+          </div>
+          <button class="modal-btn secondary" id="modalAddCart">Ajouter au panier</button>
+          <button class="modal-btn secondary" id="modalFav">♡ Ajouter aux favoris</button>
+          <div class="modal-similar">
+            <h4>Dans le même univers</h4>
+            <div id="modalSimilar"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <button class="scroll-top" id="scrollTop" aria-label="Retour en haut">↑</button>
 
   <script src="catalogues.js"></script>
   <script src="scripts.js"></script>
